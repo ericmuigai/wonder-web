@@ -107,6 +107,13 @@ npm start
 3. Make your changes
 4. Submit a pull request
 
+## Author
+
+**[Your Name]**
+- GitHub: [@ericmuigai](https://github.com/ericmuigai)
+- Website: [wonderweb.debuggedsoftware.com](https://wonderweb.debuggedsoftware.com)
+
+
 ## License
 
 This project is open source and available under the MIT License.
